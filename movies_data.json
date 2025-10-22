@@ -1,0 +1,42 @@
+{
+  "KN001": {
+    "title": "Titanik",
+    "year": "1997",
+    "genre": "Drama, Romantika",
+    "description": "Kemada sodir bo'lgan sevgi va fojia haqida",
+    "file_id": null,
+    "file_url": null
+  },
+  "KN002": {
+    "title": "Avatar",
+    "year": "2009",
+    "genre": "Fantastika, Sarguzasht",
+    "description": "Pandora sayyorasidagi hayot haqida",
+    "file_id": null,
+    "file_url": null
+  },
+  "KN": {
+    "title": "Taksi 1",
+    "year": "2009",
+    "genre": "Komediya",
+    "description": "Marsel palitsiyasi xangomalari",
+    "file_id": "BAACAgQAAxkBAAMsaPe2xnmCTth49T8ZJIxgsIwNerEAAi4JAAJSWnhRoXAevbMgOV82BA",
+    "file_url": null
+  },
+  "KN005": {
+    "title": "Qaroqchilar",
+    "year": "2014",
+    "genre": "#Boyavek #sarguzasht",
+    "description": "Xitoy kinosi",
+    "file_id": "BAACAgEAAxkBAAMMaPhVFR3w9SIP9SMfnSm2YaLkG-MAAuwEAALCmmFFJ_EtgmB1FpI2BA",
+    "file_url": null
+  },
+  "KN006": {
+    "title": "Kruella",
+    "year": "2015",
+    "genre": "Komediya,kriminal",
+    "description": "AQSH filmi",
+    "file_id": "BAACAgIAAxkBAAMfaPhW7OVRnzUSDQH7Q-FadAi5IlIAAggOAAKJ48hL_vN_xFvsCNI2BA",
+    "file_url": null
+  }
+}
